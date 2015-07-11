@@ -1,3 +1,5 @@
+Slides from the talks can be found [here](https://github.com/gophercon/2015-talks)
+
 #Index
 ###Day 1
 - [Opening Keynote](#1)
@@ -24,6 +26,8 @@
 - [Struct Tags](#20)
 - [CoreOS: Betting on Go and Winning](#21)
 - [Closing Keynote](#22)
+
+*Notes taken by LYT (sorry for typos)*
 
 ***
 #Day 1
@@ -624,7 +628,7 @@ Hana Kim
 
 ***
 
-#<a name=15>Go Dynamic Tools></a>
+#<a name=15>Go Dynamic Tools</a>
 Dmitry Vyukov
 - wrote goroutine scheduler, network poller, parallel GC, concurrent sweeping, memory alocator improvements, sync primitives, race detector, blocking profile
 - Thread/Address/MemorySanitizers
@@ -695,7 +699,7 @@ Tomas Senart
     }
 ```
 - Decorate function => decorates clients with all given decorators
-- Middleware Go patterns => form of the decorator pattern    ```
+- Middleware Go patterns => form of the decorator pattern
 
 ***
 

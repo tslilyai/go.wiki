@@ -1,5 +1,3 @@
-Welcome to the Go wiki, a collection of notes for Go.
-
 #Getting Started with Go
 - [Install Go] (https://golang.org/doc/install) (on OSX: `brew install go`)
 - [How to Write Go Code] (https://golang.org/doc/code.html)
@@ -9,18 +7,20 @@ Welcome to the Go wiki, a collection of notes for Go.
 
 #Essential References
 **Read these before writing any Go code!!!**
-
-### Tools and Practices
-- [[ Go Style and Documentation ]]
-- [Go Tools Setup in Vim] (https://github.com/thumbtack/wiki/wiki/Vim-tips)
+- [[ Go Conventions and Best Practices ]]
+- [[Tools in Go]] (a must read!)
+  - [Go Tools Setup in Vim](https://github.com/thumbtack/wiki/wiki/Vim-tips)
 - [[ Golang Libraries and Vendoring ]]
 - [[ Testing Go Code ]]
 - [[ Benchmarking and Profiling in Go ]]
 
 ### Go Services
 - [[ Go Services @ Thumbtack ]]
+- [[ Go Web App Packages and Tips ]]
 
 ###Other
 - [[Go Repository Structure]]
-- [[Go Toolchain]]
+- [[Go Toolchain]] (Compilers and more)
+- [[Semantics of Go: Misc Topics]]
 - [[Gophercon 2015]]
+
