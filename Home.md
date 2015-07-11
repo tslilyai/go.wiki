@@ -16,7 +16,6 @@
 
 ###Other
 - [[ Go Web App Packages and Tips ]]
-- [[Go Repository Structure]]
 - [[Go Toolchain]] (Compilers and more)
 - [[Semantics of Go: Misc Topics]]
 - [[Gophercon 2015]]
