@@ -14,11 +14,8 @@
 - [[ Testing Go Code ]]
 - [[ Benchmarking and Profiling in Go ]]
 
-### Go Services
-- [[ Go Services @ Thumbtack ]]
-- [[ Go Web App Packages and Tips ]]
-
 ###Other
+- [[ Go Web App Packages and Tips ]]
 - [[Go Repository Structure]]
 - [[Go Toolchain]] (Compilers and more)
 - [[Semantics of Go: Misc Topics]]
